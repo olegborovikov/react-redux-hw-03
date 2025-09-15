@@ -1,0 +1,40 @@
+import type { Ticket } from '@/shared/types/ticket'
+
+export const MOCK_TICKETS: Ticket[] = [
+  {
+    id: 1,
+    from: 'SVO',
+    to: 'LED',
+    company: 'pobeda',
+    price: 12680,
+    currency: 'RUB',
+    time: { startTime: '12:00', endTime: '16:30' },
+    duration: 270,
+    date: '2025-08-30T00:00:00Z',
+    connectionAmount: 1,
+  },
+  {
+    id: 2,
+    from: 'SVO',
+    to: 'LED',
+    company: 'redwings',
+    price: 21500,
+    currency: 'RUB',
+    time: { startTime: '14:00', endTime: '16:00' },
+    duration: 120,
+    date: '2025-09-01T00:00:00Z',
+    connectionAmount: 0,
+  },
+  {
+    id: 3,
+    from: 'SVO',
+    to: 'LED',
+    company: 's7',
+    price: 15990,
+    currency: 'RUB',
+    time: { startTime: '09:10', endTime: '11:10' },
+    duration: 140,
+    date: '2025-09-02T00:00:00Z',
+    connectionAmount: 2,
+  },
+]

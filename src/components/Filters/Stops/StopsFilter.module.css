@@ -1,0 +1,131 @@
+.group {
+  min-width: 235px;
+  margin-bottom: 16px;
+  padding: 16px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  background: var(--colors-light-lavender, #e8ebf2);
+}
+
+.title {
+  margin: 0 0 8px;
+  color: var(--colors-purple, #4e148c);
+  font-family: Inter, sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.list {
+  display: grid;
+  gap: 8px;
+  color: var(--colors-lavender, #858ae3);
+  font-family: Inter, sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.item {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.item > input[type='checkbox'] {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  width: 20px;
+  height: 20px;
+  border: 2px solid #4b2a93;
+  border-radius: 4px;
+  background: transparent;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+
+.item > input[type='checkbox']:checked {
+  background: url('/src/assets/svg/image7.svg') no-repeat center;
+  background-size: 14px;
+}
+
+.radioLike {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.radioLike > input[type='checkbox'] {
+  border-radius: 50%;
+}
+
+.radioLike > input[type='checkbox']::before {
+  content: '';
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  transform: scale(0);
+  transition: transform 0.1s ease-in-out;
+  background: #4b2a93;
+}
+
+.radioLike > input[type='checkbox']:checked::before {
+  transform: scale(1);
+}
+
+@media (max-width: 768px) {
+  .group {
+    box-shadow: none;
+    background: transparent;
+  }
+
+  .filters__mobile {
+    display: block;
+  }
+
+  .filters__desktop {
+    display: none;
+  }
+
+  .panel {
+    background: rebeccapurple;
+    color: white;
+  }
+
+  .panel label,
+  .panel span,
+  .panel h3 {
+    color: white;
+  }
+
+  .item > input[type='checkbox'] {
+    border-color: white;
+    background: transparent;
+  }
+
+  .item > input[type='checkbox']:checked {
+    border-color: white;
+    background: white url('/src/assets/svg/image7.svg') no-repeat center;
+    background-size: 14px;
+  }
+
+  .title,
+  .list,
+  .item {
+    color: white;
+  }
+}
+
+@media (max-width: 520px) {
+  .title {
+    font-size: 16px;
+    font-weight: 700;
+  }
+
+  .list {
+    font-size: 12px;
+    font-weight: 500;
+  }
+}

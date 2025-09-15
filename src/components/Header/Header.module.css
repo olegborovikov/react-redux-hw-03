@@ -1,0 +1,35 @@
+.header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 0;
+}
+
+.title {
+  margin: 0;
+  color: var(--colors-purple, #4e148c);
+  font-family: Inter, sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: normal;
+}
+
+.iconPlane {
+  margin-right: 34px;
+  width: 100px;
+  height: 80px;
+}
+
+@media (max-width: 768px) {
+  .title {
+    display: none;
+  }
+
+  .iconPlane {
+    margin-right: 0;
+  }
+
+  .header {
+    justify-content: center;
+  }
+}

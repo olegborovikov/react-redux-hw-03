@@ -1,0 +1,20 @@
+.duration {
+  display: grid;
+  gap: 8px;
+}
+
+.label {
+  color: var(--colors-lavender, #858ae3);
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}
+
+.value {
+  color: var(--colors-purple, #4e148c);
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}

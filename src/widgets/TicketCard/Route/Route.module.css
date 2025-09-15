@@ -1,0 +1,18 @@
+.route {
+  display: grid;
+  gap: 8px;
+}
+.codes {
+  color: var(--colors-lavender, #858ae3);
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}
+.times {
+  color: var(--colors-purple, #4e148c);
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}
